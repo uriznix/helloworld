@@ -1,7 +1,7 @@
 .PHONY: clean test
 
 hello: hello.c
-	cc -std=c99 -o hello hello.c
+	cc -std=c99 -pedantic -Wall -o hello hello.c
 
 clean:
 	rm -f hello
